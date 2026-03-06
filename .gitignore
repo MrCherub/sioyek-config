@@ -1,0 +1,5 @@
+local.db
+shared.db
+test.db
+last_document_path.txt
+.DS_Store
